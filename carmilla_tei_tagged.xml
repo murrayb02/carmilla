@@ -425,8 +425,8 @@
 <p><q toWhom="#father" who="#carmilla">Who can have a better right?</q> she said. <q toWhom="#father" who="#carmilla">Ask what you please, and I will tell you everything. But my story is simply one of bewilderment and darkness. I know absolutely nothing. Put any question you please, but you know, of course, the limitations mamma has placed me under.</q></p>
 <p><q toWhom="#carmilla" who="#father">Perfectly, my dear child. I need not approach the topics on which she desires our silence. Now, the marvel of last night consists in your having been removed from your bed and your room, without being wakened, and this removal having occurred apparently while the windows were still secured, and the two doors locked upon the inside. I will tell you my theory and ask you a question.</q></p>
 <p>Carmilla was leaning on her hand dejectedly; Madame and I were listening breathlessly.</p>
-<p><q>Now, my question is this. Have you ever been suspected of walking in your sleep?</q></p>
-<p><q>Never, since I was very young indeed.</q></p>
+<p><q toWhom="#carmilla" who="#father">Now, my question is this. Have you ever been suspected of walking in your sleep?</q></p>
+<p><q toWhom="#father" who="#carmilla">Never, since I was very young indeed.</q></p>
 <p><q>But you did walk in your sleep when you were young?</q></p>
 <p><q>Yes; I know I did. I have been told so often by my old nurse.</q></p>
 <p>My father smiled and nodded.</p>
