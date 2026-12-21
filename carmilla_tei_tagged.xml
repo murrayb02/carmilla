@@ -340,8 +340,8 @@
 <p>I laughed.</p>
 <p><q toWhom="#carmilla" who="#laura">You are not so old. Your first ball can hardly be forgotten yet.</q></p>
 <p><q toWhom="#laura" who="#carmilla">I remember everything about it—with an effort. I see it all, as divers see what is going on above them, through a medium, dense, rippling, but transparent. There occurred that night what has confused the picture, and made its colours faint. I was all but assassinated in my bed, wounded here,</q> she touched her breast, <q toWhom="#laura" who="#carmilla">and never was the same since.</q></p>
-<p><q>Were you near dying?</q></p>
-<p><q>Yes, very—a cruel love—strange love, that would have taken my life. Love will have its sacrifices. No sacrifice without blood. Let us go to sleep now; I feel so lazy. How can I get up just now and lock my door?</q></p>
+<p><q toWhom="#carmilla" who="#laura">Were you near dying?</q></p>
+<p><q toWhom="#laura" who="#carmilla">Yes, very—a cruel love—strange love, that would have taken my life. Love will have its sacrifices. No sacrifice without blood. Let us go to sleep now; I feel so lazy. How can I get up just now and lock my door?</q></p>
 <p>She was lying with her tiny hands buried in her rich wavy hair, under her cheek, her little head upon the pillow, and her glittering eyes followed me wherever I moved, with a kind of shy smile that I could not decipher.</p>
 <p>I bid her good night, and crept from the room with an uncomfortable sensation.</p>
 <p>I often wondered whether our pretty guest ever said her prayers. I certainly had never seen her upon her knees. In the morning she never came down until long after our family prayers were over, and at night she never left the drawing room to attend our brief evening prayers in the hall.</p>
