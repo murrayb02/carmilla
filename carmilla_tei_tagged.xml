@@ -435,7 +435,7 @@
 <p><q toWhom="#father #carmilla" who="#laura">And how, papa, do you account for her finding herself on the sofa in the dressing room, which we had searched so carefully?</q></p>
 <p><q toWhom="#laura #carmilla" who="#father">She came there after you had searched it, still in her sleep, and at last awoke spontaneously, and was as much surprised to find herself where she was as any one else. I wish all mysteries were as easily and innocently explained as yours, Carmilla,</q> he said, laughing. <q toWhom="#laura #carmilla" who="#father">And so we may congratulate ourselves on the certainty that the most natural explanation of the occurrence is one that involves no drugging, no tampering with locks, no burglars, or poisoners, or witches—nothing that need alarm Carmilla, or anyone else, for our safety.</q></p>
 <p>Carmilla was looking charmingly. Nothing could be more beautiful than her tints. Her beauty was, I think, enhanced by that graceful languor that was peculiar to her. I think my father was silently contrasting her looks with mine, for he said:</p>
-<p><q>I wish my poor Laura was looking more like herself</q>; and he sighed.</p>
+<p><q toWhom="#carmilla" who="#father">I wish my poor Laura was looking more like herself</q>; and he sighed.</p>
 <p>So our alarms were happily ended, and Carmilla restored to her friends.</p>
 </div>
 </body>
