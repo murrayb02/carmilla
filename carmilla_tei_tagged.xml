@@ -5,7 +5,7 @@
 <publicationStmt><p>Unpublished working edition.</p></publicationStmt>
 <sourceDesc><p>Project Gutenberg ebook 10007.</p></sourceDesc>
 </fileDesc>
-<xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><profileDesc>
+<xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><profileDesc>
 <particDesc>
 <listPerson>
 <person xml:id="laura"><persName>Laura</persName></person>
@@ -246,24 +246,24 @@
 <p><q toWhom="#father" who="#carmilla">But that very circumstance frightens one horribly,</q> said Carmilla.</p>
 <p><q toWhom="#carmilla" who="#father">How so?</q> inquired my father.</p>
 <p><q toWhom="#father" who="#carmilla">I am so afraid of fancying I see such things; I think it would be as bad as reality.</q></p>
-<p><q>We are in God’s hands: nothing can happen without his permission, and all will end well for those who love him. He is our faithful creator; He has made us all, and will take care of us.</q></p>
-<p><q>Creator! <hi rend="italic">Nature!</hi></q> said the young lady in answer to my gentle father. <q>And this disease that invades the country is natural. Nature. All things proceed from Nature—don’t they? All things in the heaven, in the earth, and under the earth, act and live as Nature ordains? I think so.</q></p>
-<p><q>The doctor said he would come here today,</q> said my father, after a silence. <q>I want to know what he thinks about it, and what he thinks we had better do.</q></p>
-<p><q>Doctors never did me any good,</q> said Carmilla.</p>
-<p><q>Then you have been ill?</q> I asked.</p>
-<p><q>More ill than ever you were,</q> she answered.</p>
-<p><q>Long ago?</q></p>
-<p><q>Yes, a long time. I suffered from this very illness; but I forget all but my pain and weakness, and they were not so bad as are suffered in other diseases.</q></p>
-<p><q>You were very young then?</q></p>
-<p><q>I dare say, let us talk no more of it. You would not wound a friend?</q></p>
+<p><q who="#father" toWhom="#carmilla">We are in God’s hands: nothing can happen without his permission, and all will end well for those who love him. He is our faithful creator; He has made us all, and will take care of us.</q></p>
+<p><q who="#carmilla" toWhom="#father">Creator! <hi rend="italic">Nature!</hi></q> said the young lady in answer to my gentle father. <q who="#carmilla" toWhom="#father">And this disease that invades the country is natural. Nature. All things proceed from Nature—don’t they? All things in the heaven, in the earth, and under the earth, act and live as Nature ordains? I think so.</q></p>
+<p><q who="#father" toWhom="#carmilla">The doctor said he would come here today,</q> said my father, after a silence. <q who="#father" toWhom="#carmilla">I want to know what he thinks about it, and what he thinks we had better do.</q></p>
+<p><q who="carmilla" toWhom="#father">Doctors never did me any good,</q> said Carmilla.</p>
+<p><q who="#laura" toWhom="#carmilla">Then you have been ill?</q> I asked.</p>
+<p><q who="#carmilla" toWhom="#laura">More ill than ever you were,</q> she answered.</p>
+<p><q who="#laura" toWhom="#carmilla">Long ago?</q></p>
+<p><q who="#carmilla" toWhom="#laura">Yes, a long time. I suffered from this very illness; but I forget all but my pain and weakness, and they were not so bad as are suffered in other diseases.</q></p>
+<p><q who="#laura" toWhom="#carmilla">You were very young then?</q></p>
+<p><q who="#carmilla" toWhom="#laura">I dare say, let us talk no more of it. You would not wound a friend?</q></p>
 <p>She looked languidly in my eyes, and passed her arm round my waist lovingly, and led me out of the room. My father was busy over some papers near the window.</p>
-<p><q>Why does your papa like to frighten us?</q> said the pretty girl with a sigh and a little shudder.</p>
-<p><q>He doesn’t, dear Carmilla, it is the very furthest thing from his mind.</q></p>
-<p><q>Are you afraid, dearest?</q></p>
-<p><q>I should be very much if I fancied there was any real danger of my being attacked as those poor people were.</q></p>
-<p><q>You are afraid to die?</q></p>
-<p><q>Yes, every one is.</q></p>
-<p><q>But to die as lovers may—to die together, so that they may live together.</q></p>
+<p><q who="#carmilla" toWhom="#laura">Why does your papa like to frighten us?</q> said the pretty girl with a sigh and a little shudder.</p>
+<p><q who="#laura" toWhom="#carmilla">He doesn’t, dear Carmilla, it is the very furthest thing from his mind.</q></p>
+<p><q who="#carmilla" toWhom="#laura">Are you afraid, dearest?</q></p>
+<p><q who="#laura" toWhom="#carmilla">I should be very much if I fancied there was any real danger of my being attacked as those poor people were.</q></p>
+<p><q who="#carmilla" toWhom="#laura">You are afraid to die?</q></p>
+<p><q who="#laura" toWhom="#carmilla">Yes, every one is.</q></p>
+<p><q who="#carmilla" toWhom="#laura">But to die as lovers may—to die together, so that they may live together.</q></p>
 <p>Girls are caterpillars while they live in the world, to be finally butterflies when the summer comes; but in the meantime there are grubs and larvae, don’t you see—each with their peculiar propensities, necessities and structure. So says Monsieur Buffon, in his big book, in the next room.<q/></p>
 <p>Later in the day the doctor came, and was closeted with papa for some time.</p>
 <p>He was a skilful man, of sixty and upwards, he wore powder, and shaved his pale face as smooth as a pumpkin. He and papa emerged from the room together, and I heard papa laugh, and say as they came out:</p>
