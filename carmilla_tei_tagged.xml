@@ -454,9 +454,9 @@
 <p><q toWhom="#laura" who="#father">Laura, dear, come here for a moment. Madame, we shan’t trouble you, the doctor says, at present.</q></p>
 <p>Accordingly I approached, for the first time a little alarmed; for, although I felt very weak, I did not feel ill; and strength, one always fancies, is a thing that may be picked up when we please.</p>
 <p>My father held out his hand to me, as I drew near, but he was looking at the doctor, and he said:</p>
-<p><q>It certainly is very odd; I don’t understand it quite. Laura, come here, dear; now attend to Doctor Spielsberg, and recollect yourself.</q></p>
-<p><q>You mentioned a sensation like that of two needles piercing the skin, somewhere about your neck, on the night when you experienced your first horrible dream. Is there still any soreness?</q></p>
-<p><q>None at all,</q> I answered.</p>
+<p><q toWhom="#laura #doctor" who="#father">It certainly is very odd; I don’t understand it quite. Laura, come here, dear; now attend to Doctor Spielsberg, and recollect yourself.</q></p>
+<p><q toWhom="#laura" who="#doctor">You mentioned a sensation like that of two needles piercing the skin, somewhere about your neck, on the night when you experienced your first horrible dream. Is there still any soreness?</q></p>
+<p><q toWhom="#doctor" who="#laura">None at all,</q> I answered.</p>
 <p><q>Can you indicate with your finger about the point at which you think this occurred?</q></p>
 <p><q>Very little below my throat—here,</q> I answered.</p>
 <p>I wore a morning dress, which covered the place I pointed to.</p>
