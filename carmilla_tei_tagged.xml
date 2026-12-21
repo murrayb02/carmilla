@@ -529,8 +529,8 @@ Besides which, I very well know that you generally require proof for what you be
 <p><q toWhom="#father" who="#general">We have been very old friends; I knew you would feel for me, childless as I am. She had become an object of very near interest to me, and repaid my care by an affection that cheered my home and made my life happy. That is all gone. The years that remain to me on earth may not be very long; but by God’s mercy I hope to accomplish a service to mankind before I die, and to subserve the vengeance of Heaven upon the fiends who have murdered my poor child in the spring of her hopes and beauty!</q></p>
 <p><q toWhom="#general" who="#father">You said, just now, that you intended relating everything as it occurred,</q> said my father. <q toWhom="#general" who="#father">Pray do; I assure you that it is not mere curiosity that prompts me.</q></p>
 <p>By this time we had reached the point at which the Drunstall road, by which the General had come, diverges from the road which we were traveling to Karnstein.</p>
-<p><q>How far is it to the ruins?</q> inquired the General, looking anxiously forward.</p>
-<p><q>About half a league,</q> answered my father. <q>Pray let us hear the story you were so good as to promise.</q></p>
+<p><q toWhom="#father" who="#general">How far is it to the ruins?</q> inquired the General, looking anxiously forward.</p>
+<p><q toWhom="#general" who="#father">About half a league,</q> answered my father. <q toWhom="#general" who="#father">Pray let us hear the story you were so good as to promise.</q></p>
 </div>
 </body>
 </text>
