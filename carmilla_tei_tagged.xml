@@ -5,7 +5,7 @@
 <publicationStmt><p>Unpublished working edition.</p></publicationStmt>
 <sourceDesc><p>Project Gutenberg ebook 10007.</p></sourceDesc>
 </fileDesc>
-<xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><profileDesc>
+<xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><profileDesc>
 <particDesc>
 <listPerson>
 <person xml:id="laura"><persName>Laura</persName></person>
@@ -19,6 +19,7 @@
 <person xml:id="mme-perrodon"><persName>Madame Perrodon</persName></person> 
 <person xml:id="mademoiselle-de-lafontaine"><persName> Mademoiselle De Lafontaine</persName></person>
 <person xml:id="carmilla-mother"><persName>The lady with a commanding air and figure</persName></person>
+<person xml:id="doctor"><persName>The doctor</persName></person>
 <person xml:id="mountebank"><persName>The hunchback the peddlar or the mountebank</persName></person>
 </listPerson>
 </particDesc>
@@ -263,13 +264,12 @@
 <p><q who="#laura" toWhom="#carmilla">I should be very much if I fancied there was any real danger of my being attacked as those poor people were.</q></p>
 <p><q who="#carmilla" toWhom="#laura">You are afraid to die?</q></p>
 <p><q who="#laura" toWhom="#carmilla">Yes, every one is.</q></p>
-<p><q who="#carmilla" toWhom="#laura">But to die as lovers may—to die together, so that they may live together.</q></p>
-<p>Girls are caterpillars while they live in the world, to be finally butterflies when the summer comes; but in the meantime there are grubs and larvae, don’t you see—each with their peculiar propensities, necessities and structure. So says Monsieur Buffon, in his big book, in the next room.<q/></p>
+<p><q who="#carmilla" toWhom="#laura">But to die as lovers may—to die together, so that they may live together. Girls are caterpillars while they live in the world, to be finally butterflies when the summer comes; but in the meantime there are grubs and larvae, don’t you see—each with their peculiar propensities, necessities and structure. So says Monsieur Buffon, in his big book, in the next room.</q></p>
 <p>Later in the day the doctor came, and was closeted with papa for some time.</p>
 <p>He was a skilful man, of sixty and upwards, he wore powder, and shaved his pale face as smooth as a pumpkin. He and papa emerged from the room together, and I heard papa laugh, and say as they came out:</p>
-<p><q>Well, I do wonder at a wise man like you. What do you say to hippogriffs and dragons?</q></p>
+<p><q who="#father" toWhom="#doctor">Well, I do wonder at a wise man like you. What do you say to hippogriffs and dragons?</q></p>
 <p>The doctor was smiling, and made answer, shaking his head—</p>
-<p><q>Nevertheless life and death are mysterious states, and we know little of the resources of either.</q></p>
+<p><q who="#doctor" toWhom="#father">Nevertheless life and death are mysterious states, and we know little of the resources of either.</q></p>
 <p>And so they walked on, and I heard no more. I did not then know what the doctor had been broaching, but I think I guess it now.</p>
 </div>
 </body>
