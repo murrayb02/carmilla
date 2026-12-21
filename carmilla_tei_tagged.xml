@@ -460,7 +460,7 @@
 <p><q toWhom="#laura" who="#doctor">Can you indicate with your finger about the point at which you think this occurred?</q></p>
 <p><q toWhom="#doctor" who="#laura">Very little below my throat—here,</q> I answered.</p>
 <p>I wore a morning dress, which covered the place I pointed to.</p>
-<p><q>Now you can satisfy yourself,</q> said the doctor. <q>You won’t mind your papa’s lowering your dress a very little. It is necessary, to detect a symptom of the complaint under which you have been suffering.</q></p>
+<p><q toWhom="#laura" who="#doctor">Now you can satisfy yourself,</q> said the doctor. <q toWhom="#laura" who="#doctor">You won’t mind your papa’s lowering your dress a very little. It is necessary, to detect a symptom of the complaint under which you have been suffering.</q></p>
 <p>I acquiesced. It was only an inch or two below the edge of my collar.</p>
 <p><q>God bless me!—so it is,</q> exclaimed my father, growing pale.</p>
 <p><q>You see it now with your own eyes,</q> said the doctor, with a gloomy triumph.</p>
