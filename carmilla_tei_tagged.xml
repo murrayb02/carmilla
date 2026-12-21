@@ -242,8 +242,8 @@
 <p><q toWhom="#laura" who="#carmilla">How dares that mountebank insult us so? Where is your father? I shall demand redress from him. My father would have had the wretch tied up to the pump, and flogged with a cart whip, and burnt to the bones with the cattle brand!</q></p>
 <p>She retired from the window a step or two, and sat down, and had hardly lost sight of the offender, when her wrath subsided as suddenly as it had risen, and she gradually recovered her usual tone, and seemed to forget the little hunchback and his follies.</p>
 <p>My father was out of spirits that evening. On coming in he told us that there had been another case very similar to the two fatal ones which had lately occurred. The sister of a young peasant on his estate, only a mile away, was very ill, had been, as she described it, attacked very nearly in the same way, and was now slowly but steadily sinking.</p>
-<p><q toWhom="#carmilla" who="#father">All this,</q> said my father, <q>is strictly referable to natural causes. These poor people infect one another with their superstitions, and so repeat in imagination the images of terror that have infested their neighbors.</q></p>
-<p><q>But that very circumstance frightens one horribly,</q> said Carmilla.</p>
+<p><q toWhom="#carmilla" who="#father">All this,</q> said my father, <q toWhom="#carmilla" who="#father">is strictly referable to natural causes. These poor people infect one another with their superstitions, and so repeat in imagination the images of terror that have infested their neighbors.</q></p>
+<p><q toWhom="#father" who="#carmilla">But that very circumstance frightens one horribly,</q> said Carmilla.</p>
 <p><q>How so?</q> inquired my father.</p>
 <p><q>I am so afraid of fancying I see such things; I think it would be as bad as reality.</q></p>
 <p><q>We are in God’s hands: nothing can happen without his permission, and all will end well for those who love him. He is our faithful creator; He has made us all, and will take care of us.</q></p>
