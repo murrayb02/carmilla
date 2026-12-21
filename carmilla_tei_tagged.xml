@@ -510,8 +510,8 @@
 <p>We had not long resumed our drive, when the General began to talk, with his usual soldierly directness, of the bereavement, as he termed it, which he had sustained in the death of his beloved niece and ward; and he then broke out in a tone of intense bitterness and fury, inveighing against the <q>hellish arts</q> to which she had fallen a victim, and expressing, with more exasperation than piety, his wonder that Heaven should tolerate so monstrous an indulgence of the lusts and malignity of hell.</p>
 <p>My father, who saw at once that something very extraordinary had befallen, asked him, if not too painful to him, to detail the circumstances which he thought justified the strong terms in which he expressed himself.</p>
 <p><q toWhom="#father" who="#general">I should tell you all with pleasure,</q> said the General, <q toWhom="#father" who="#general">but you would not believe me.</q></p>
-<p><q>Why should I not?</q> he asked.</p>
-<p><q>Because,</q> he answered testily, <q>you believe in nothing but what consists with your own prejudices and illusions. I remember when I was like you, but I have learned better.</q></p>
+<p><q toWhom="#general" who="#father">Why should I not?</q> he asked.</p>
+<p><q toWhom="#father" who="#general">Because,</q> he answered testily, <q>you believe in nothing but what consists with your own prejudices and illusions. I remember when I was like you, but I have learned better.</q></p>
 <p><q>Try me,</q> said my father; <q>I am not such a dogmatist as you suppose.</q></p>
 <p>Besides which, I very well know that you generally require proof for what you believe, and am, therefore, very strongly predisposed to respect your conclusions.<q/></p>
 <p><q>You are right in supposing that I have not been led lightly into a belief in the marvelous—for what I have experienced is marvelous—and I have been forced by extraordinary evidence to credit that which ran counter, diametrically, to all my theories. I have been made the dupe of a preternatural conspiracy.</q></p>
