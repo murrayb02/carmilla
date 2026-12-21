@@ -475,7 +475,7 @@
 <p><q toWhom="#doctor" who="#father">Certainly,</q> said my father.</p>
 <p>He called Madame to him, and said:</p>
 <p><q toWhom="#mme-perrodon" who="#doctor">I find my young friend here far from well. It won’t be of any great consequence, I hope; but it will be necessary that some steps be taken, which I will explain by-and-by; but in the meantime, Madame, you will be so good as not to let Miss Laura be alone for one moment. That is the only direction I need give for the present. It is indispensable.</q></p>
-<p><q>We may rely upon your kindness, Madame, I know,</q> added my father.</p>
+<p><q toWhom="#mme-perrodon" who="#father">We may rely upon your kindness, Madame, I know,</q> added my father.</p>
 <p>Madame satisfied him eagerly.</p>
 <p><q>And you, dear Laura, I know you will observe the doctor’s direction.</q></p>
 <p><q>I shall have to ask your opinion upon another patient, whose symptoms slightly resemble those of my daughter, that have just been detailed to you—very much milder in degree, but I believe quite of the same sort. She is a young lady—our guest; but as you say you will be passing this way again this evening, you can’t do better than take your supper here, and you can then see her. She does not come down till the afternoon.</q></p>
