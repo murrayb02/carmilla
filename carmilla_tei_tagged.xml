@@ -338,8 +338,8 @@
 <p><q toWhom="#carmilla" who="#laura">No; how you do run on. What is it like? How charming it must be.</q></p>
 <p><q toWhom="#laura" who="#carmilla">I almost forget, it is years ago.</q></p>
 <p>I laughed.</p>
-<p><q>You are not so old. Your first ball can hardly be forgotten yet.</q></p>
-<p><q>I remember everything about it—with an effort. I see it all, as divers see what is going on above them, through a medium, dense, rippling, but transparent. There occurred that night what has confused the picture, and made its colours faint. I was all but assassinated in my bed, wounded here,</q> she touched her breast, <q>and never was the same since.</q></p>
+<p><q toWhom="#carmilla" who="#laura">You are not so old. Your first ball can hardly be forgotten yet.</q></p>
+<p><q toWhom="#laura" who="#carmilla">I remember everything about it—with an effort. I see it all, as divers see what is going on above them, through a medium, dense, rippling, but transparent. There occurred that night what has confused the picture, and made its colours faint. I was all but assassinated in my bed, wounded here,</q> she touched her breast, <q toWhom="#laura" who="#carmilla">and never was the same since.</q></p>
 <p><q>Were you near dying?</q></p>
 <p><q>Yes, very—a cruel love—strange love, that would have taken my life. Love will have its sacrifices. No sacrifice without blood. Let us go to sleep now; I feel so lazy. How can I get up just now and lock my door?</q></p>
 <p>She was lying with her tiny hands buried in her rich wavy hair, under her cheek, her little head upon the pillow, and her glittering eyes followed me wherever I moved, with a kind of shy smile that I could not decipher.</p>
