@@ -368,9 +368,9 @@
 <p><q toWhom="#mademoiselle-de-lafontaine #mme-perrodon" who="#laura">You must not say a word about it to Carmilla, because she can see down that walk from her room window,</q> I interposed, <q toWhom="#mademoiselle-de-lafontaine #mme-perrodon" who="#laura">and she is, if possible, a greater coward than I.</q></p>
 <p>Carmilla came down rather later than usual that day.</p>
 <p><q toWhom="#laura" who="#carmilla">I was so frightened last night,</q> she said, so soon as were together, <q toWhom="#laura" who="#carmilla">and I am sure I should have seen something dreadful if it had not been for that charm I bought from the poor little hunchback whom I called such hard names. I had a dream of something black coming round my bed, and I awoke in a perfect horror, and I really thought, for some seconds, I saw a dark figure near the chimneypiece, but I felt under my pillow for my charm, and the moment my fingers touched it, the figure disappeared, and I felt quite certain, only that I had it by me, that something frightful would have made its appearance, and, perhaps, throttled me, as it did those poor people we heard of.</q></p>
-<p><q>Well, listen to me,</q> I began, and recounted my adventure, at the recital of which she appeared horrified.</p>
-<p><q>And had you the charm near you?</q> she asked, earnestly.</p>
-<p><q>No, I had dropped it into a china vase in the drawing room, but I shall certainly take it with me tonight, as you have so much faith in it.</q></p>
+<p><q toWhom="#carmilla" who="#laura">Well, listen to me,</q> I began, and recounted my adventure, at the recital of which she appeared horrified.</p>
+<p><q toWhom="#laura" who="#carmilla">And had you the charm near you?</q> she asked, earnestly.</p>
+<p><q toWhom="#carmilla" who="#laura">No, I had dropped it into a china vase in the drawing room, but I shall certainly take it with me tonight, as you have so much faith in it.</q></p>
 <p>At this distance of time I cannot tell you, or even understand, how I overcame my horror so effectually as to lie alone in my room that night. I remember distinctly that I pinned the charm to my pillow. I fell asleep almost immediately, and slept even more soundly than usual all night.</p>
 <p>Next night I passed as well. My sleep was delightfully deep and dreamless.</p>
 <p>But I wakened with a sense of lassitude and melancholy, which, however, did not exceed a degree that was almost luxurious.</p>
