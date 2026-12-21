@@ -375,10 +375,10 @@
 <p>Next night I passed as well. My sleep was delightfully deep and dreamless.</p>
 <p>But I wakened with a sense of lassitude and melancholy, which, however, did not exceed a degree that was almost luxurious.</p>
 <p><q toWhom="#laura" who="#carmilla">Well, I told you so,</q> said Carmilla, when I described my quiet sleep, <q toWhom="#laura" who="#carmilla">I had such delightful sleep myself last night; I pinned the charm to the breast of my nightdress. It was too far away the night before. I am quite sure it was all fancy, except the dreams. I used to think that evil spirits made dreams, but our doctor told me it is no such thing. Only a fever passing by, or some other malady, as they often do, he said, knocks at the door, and not being able to get in, passes on, with that alarm.</q></p>
-<p><q>And what do you think the charm is?</q> said I.</p>
-<p><q>It has been fumigated or immersed in some drug, and is an antidote against the malaria,</q> she answered.</p>
-<p><q>Then it acts only on the body?</q></p>
-<p><q>Certainly; you don’t suppose that evil spirits are frightened by bits of ribbon, or the perfumes of a druggist’s shop? No, these complaints, wandering in the air, begin by trying the nerves, and so infect the brain, but before they can seize upon you, the antidote repels them. That I am sure is what the charm has done for us. It is nothing magical, it is simply natural.</q></p>
+<p><q toWhom="#carmilla" who="#laura">And what do you think the charm is?</q> said I.</p>
+<p><q toWhom="#laura" who="#carmilla">It has been fumigated or immersed in some drug, and is an antidote against the malaria,</q> she answered.</p>
+<p><q toWhom="#carmilla" who="#laura">Then it acts only on the body?</q></p>
+<p><q toWhom="#laura" who="#carmilla">Certainly; you don’t suppose that evil spirits are frightened by bits of ribbon, or the perfumes of a druggist’s shop? No, these complaints, wandering in the air, begin by trying the nerves, and so infect the brain, but before they can seize upon you, the antidote repels them. That I am sure is what the charm has done for us. It is nothing magical, it is simply natural.</q></p>
 <p>I should have been happier if I could have quite agreed with Carmilla, but I did my best, and the impression was a little losing its force.</p>
 <p>For some nights I slept profoundly; but still every morning I felt the same lassitude, and a languor weighed upon me all day. I felt myself a changed girl. A strange melancholy was stealing over me, a melancholy that I would not have interrupted. Dim thoughts of death began to open, and an idea that I was slowly sinking took gentle, and, somehow, not unwelcome, possession of me. If it was sad, the tone of mind which this induced was also sweet.</p>
 <p>Whatever it might be, my soul acquiesced in it.</p>
