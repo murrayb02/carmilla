@@ -469,9 +469,9 @@
 <p><q who="#laura" toWhom="#doctor"> Is there any danger?</q>I urged, in great trepidation.</p>
 <p><q toWhom="#laura" who="#doctor">I trust not, my dear,</q> answered the doctor. <q toWhom="#laura" who="#doctor">I don’t see why you should not recover. I don’t see why you should not begin immediately to get better. That is the point at which the sense of strangulation begins?</q></p>
 <p><q toWhom="#doctor" who="#laura">Yes,</q> I answered.</p>
-<p><q>And—recollect as well as you can—the same point was a kind of center of that thrill which you described just now, like the current of a cold stream running against you?</q></p>
-<p><q>It may have been; I think it was.</q></p>
-<p><q>Ay, you see?</q> he added, turning to my father. <q>Shall I say a word to Madame?</q></p>
+<p><q toWhom="#laura" who="#doctor">And—recollect as well as you can—the same point was a kind of center of that thrill which you described just now, like the current of a cold stream running against you?</q></p>
+<p><q toWhom="#doctor" who="#laura">It may have been; I think it was.</q></p>
+<p><q toWhom="#father" who="#doctor">Ay, you see?</q> he added, turning to my father. <q>Shall I say a word to Madame?</q></p>
 <p><q>Certainly,</q> said my father.</p>
 <p>He called Madame to him, and said:</p>
 <p><q>I find my young friend here far from well. It won’t be of any great consequence, I hope; but it will be necessary that some steps be taken, which I will explain by-and-by; but in the meantime, Madame, you will be so good as not to let Miss Laura be alone for one moment. That is the only direction I need give for the present. It is indispensable.</q></p>
