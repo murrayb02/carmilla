@@ -427,8 +427,8 @@
 <p>Carmilla was leaning on her hand dejectedly; Madame and I were listening breathlessly.</p>
 <p><q toWhom="#carmilla" who="#father">Now, my question is this. Have you ever been suspected of walking in your sleep?</q></p>
 <p><q toWhom="#father" who="#carmilla">Never, since I was very young indeed.</q></p>
-<p><q>But you did walk in your sleep when you were young?</q></p>
-<p><q>Yes; I know I did. I have been told so often by my old nurse.</q></p>
+<p><q toWhom="#carmilla" who="#father">But you did walk in your sleep when you were young?</q></p>
+<p><q toWhom="#father" who="#carmilla">Yes; I know I did. I have been told so often by my old nurse.</q></p>
 <p>My father smiled and nodded.</p>
 <p><q>Well, what has happened is this. You got up in your sleep, unlocked the door, not leaving the key, as usual, in the lock, but taking it out and locking it on the outside; you again took the key out, and carried it away with you to some one of the five-and-twenty rooms on this floor, or perhaps upstairs or downstairs. There are so many rooms and closets, so much heavy furniture, and such accumulations of lumber, that it would require a week to search this old house thoroughly. Do you see, now, what I mean?</q></p>
 <p><q>I do, but not all,</q> she answered.</p>
