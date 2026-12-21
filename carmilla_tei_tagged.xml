@@ -132,7 +132,7 @@
 <p><q toWhom="#laura #mme-perrodon" who="#mademoiselle-de-lafontaine">She is absolutely beautiful,</q> threw in Mademoiselle, who had peeped for a moment into the stranger’s room.</p>
 <p><q toWhom="#laura #mademoiselle-de-lafontaine" who="#mme-perrodon">And such a sweet voice!</q> added Madame Perrodon.</p>
 <p><q toWhom="#laura #mme-perrodon" who="#mademoiselle-de-lafontaine">Did you remark a woman in the carriage, after it was set up again, who did not get out,</q> inquired Mademoiselle, <q toWhom="#laura #mme-perrodon" who="#mademoiselle-de-lafontaine">but only looked from the window?</q></p>
-<p><q>No, we had not seen her.</q></p>
+<p><q toWhom="#mademoiselle-de-lafontaine" who="#mme-perrodon #laura">No, we had not seen her.</q></p>
 <p>Then she described a hideous black woman, with a sort of colored turban on her head, and who was gazing all the time from the carriage window, nodding and grinning derisively towards the ladies, with gleaming eyes and large white eyeballs, and her teeth set as if in fury.</p>
 <p><q>Did you remark what an ill-looking pack of men the servants were?</q> asked Madame.</p>
 <p><q>Yes,</q> said my father, who had just come in, <q>ugly, hang-dog looking fellows as ever I beheld in my life. I hope they mayn’t rob the poor lady in the forest. They are clever rogues, however; they got everything to rights in a minute.</q></p>
