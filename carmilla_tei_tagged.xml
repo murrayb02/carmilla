@@ -244,7 +244,7 @@
 <p>My father was out of spirits that evening. On coming in he told us that there had been another case very similar to the two fatal ones which had lately occurred. The sister of a young peasant on his estate, only a mile away, was very ill, had been, as she described it, attacked very nearly in the same way, and was now slowly but steadily sinking.</p>
 <p><q toWhom="#carmilla" who="#father">All this,</q> said my father, <q toWhom="#carmilla" who="#father">is strictly referable to natural causes. These poor people infect one another with their superstitions, and so repeat in imagination the images of terror that have infested their neighbors.</q></p>
 <p><q toWhom="#father" who="#carmilla">But that very circumstance frightens one horribly,</q> said Carmilla.</p>
-<p><q>How so?</q> inquired my father.</p>
+<p><q toWhom="#carmilla" who="#father">How so?</q> inquired my father.</p>
 <p><q>I am so afraid of fancying I see such things; I think it would be as bad as reality.</q></p>
 <p><q>We are in God’s hands: nothing can happen without his permission, and all will end well for those who love him. He is our faithful creator; He has made us all, and will take care of us.</q></p>
 <p><q>Creator! <hi rend="italic">Nature!</hi></q> said the young lady in answer to my gentle father. <q>And this disease that invades the country is natural. Nature. All things proceed from Nature—don’t they? All things in the heaven, in the earth, and under the earth, act and live as Nature ordains? I think so.</q></p>
