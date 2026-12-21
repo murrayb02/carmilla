@@ -58,10 +58,10 @@
     <head>II. A Guest</head>
 <p>I am now going to tell you something so strange that it will require all your faith in my veracity to believe my story. It is not only true, nevertheless, but truth of which I have been an eyewitness.</p>
 <p>It was a sweet summer evening, and my father asked me, as he sometimes did, to take a little ramble with him along that beautiful forest vista which I have mentioned as lying in front of the schloss.</p>
-<p><q>General Spielsdorf cannot come to us so soon as I had hoped,</q> said my father, as we pursued our walk.</p>
+<p><q toWhom="#laura" who="#father">General Spielsdorf cannot come to us so soon as I had hoped,</q> said my father, as we pursued our walk.</p>
 <p>He was to have paid us a visit of some weeks, and we had expected his arrival next day. He was to have brought with him a young lady, his niece and ward, Mademoiselle Rheinfeldt, whom I had never seen, but whom I had heard described as a very charming girl, and in whose society I had promised myself many happy days. I was more disappointed than a young lady living in a town, or a bustling neighborhood can possibly imagine. This visit, and the new acquaintance it promised, had furnished my day dream for many weeks.</p>
-<p><q>And how soon does he come?</q> I asked.</p>
-<p><q>Not till autumn. Not for two months, I dare say,</q> he answered. <q>And I am very glad now, dear, that you never knew Mademoiselle Rheinfeldt.</q></p>
+<p><q toWhom="#father" who="#laura">And how soon does he come?</q> I asked.</p>
+<p><q toWhom="#laura" who="#father">Not till autumn. Not for two months, I dare say,</q> he answered. <q toWhom="#laura" who="#father">And I am very glad now, dear, that you never knew Mademoiselle Rheinfeldt.</q></p>
 <p><q>And why?</q> I asked, both mortified and curious.</p>
 <p><q>Because the poor young lady is dead,</q> he replied. <q>I quite forgot I had not told you, but you were not in the room when I received the General’s letter this evening.</q></p>
 <p>I was very much shocked. General Spielsdorf had mentioned in his first letter, six or seven weeks before, that she was not so well as he would wish her, but there was nothing to suggest the remotest suspicion of danger.</p>
