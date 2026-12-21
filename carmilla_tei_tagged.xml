@@ -5,7 +5,7 @@
 <publicationStmt><p>Unpublished working edition.</p></publicationStmt>
 <sourceDesc><p>Project Gutenberg ebook 10007.</p></sourceDesc>
 </fileDesc>
-<xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><profileDesc>
+<xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><profileDesc>
 <particDesc>
 <listPerson>
 <person xml:id="laura"><persName>Laura</persName></person>
@@ -116,10 +116,10 @@
 <p>Nothing remained to assure us that the adventure had not been an illusion of a moment but the young lady, who just at that moment opened her eyes. I could not see, for her face was turned from me, but she raised her head, evidently looking about her, and I heard a very sweet voice ask complainingly, <q toWhom="#mme-perrodon" who="#carmilla">Where is mamma?</q></p>
 <p>Our good Madame Perrodon answered tenderly, and added some comfortable assurances.</p>
 <p>I then heard her ask:</p>
-<p><q toWhom="#mme-perrodon" who="#carmilla">Where am I? What is this place?</q> and after that she said, <q>I don’t see the carriage; and Matska, where is she?</q></p>
+<p><q toWhom="#mme-perrodon" who="#carmilla">Where am I? What is this place?</q> and after that she said, <q toWhom="#mme-perrodon" who="#carmilla">I don’t see the carriage; and Matska, where is she?</q></p>
 <p>Madame answered all her questions in so far as she understood them; and gradually the young lady remembered how the misadventure came about, and was glad to hear that no one in, or in attendance on, the carriage was hurt; and on learning that her mamma had left her here, till her return in about three months, she wept.</p>
 <p>I was going to add my consolations to those of Madame Perrodon when Mademoiselle De Lafontaine placed her hand upon my arm, saying:</p>
-<p><q>Don’t approach, one at a time is as much as she can at present converse with; a very little excitement would possibly overpower her now.</q></p>
+<p><q toWhom="#laura" who="#mademoiselle-de-lafontaine">Don’t approach, one at a time is as much as she can at present converse with; a very little excitement would possibly overpower her now.</q></p>
 <p>As soon as she is comfortably in bed, I thought, I will run up to her room and see her.</p>
 <p>My father in the meantime had sent a servant on horseback for the physician, who lived about two leagues away; and a bedroom was being prepared for the young lady’s reception.</p>
 <p>The stranger now rose, and leaning on Madame’s arm, walked slowly over the drawbridge and into the castle gate.</p>
@@ -127,11 +127,11 @@
 <p>It is furnished in old carved oak, with large carved cabinets, and the chairs are cushioned with crimson Utrecht velvet. The walls are covered with tapestry, and surrounded with great gold frames, the figures being as large as life, in ancient and very curious costume, and the subjects represented are hunting, hawking, and generally festive. It is not too stately to be extremely comfortable; and here we had our tea, for with his usual patriotic leanings he insisted that the national beverage should make its appearance regularly with our coffee and chocolate.</p>
 <p>We sat here this night, and with candles lighted, were talking over the adventure of the evening.</p>
 <p>Madame Perrodon and Mademoiselle De Lafontaine were both of our party. The young stranger had hardly lain down in her bed when she sank into a deep sleep; and those ladies had left her in the care of a servant.</p>
-<p><q>How do you like our guest?</q> I asked, as soon as Madame entered. <q>Tell me all about her?</q></p>
-<p><q>I like her extremely,</q> answered Madame, <q>she is, I almost think, the prettiest creature I ever saw; about your age, and so gentle and nice.</q></p>
-<p><q>She is absolutely beautiful,</q> threw in Mademoiselle, who had peeped for a moment into the stranger’s room.</p>
-<p><q>And such a sweet voice!</q> added Madame Perrodon.</p>
-<p><q>Did you remark a woman in the carriage, after it was set up again, who did not get out,</q> inquired Mademoiselle, <q>but only looked from the window?</q></p>
+<p><q who="#laura" toWhom="#mme-perrodon">How do you like our guest?</q> I asked, as soon as Madame entered. <q who="#laura" toWhom="#mme-perrodon">Tell me all about her?</q></p>
+<p><q toWhom="#laura" who="#mme-perrodon">I like her extremely,</q> answered Madame, <q toWhom="#laura" who="#mme-perrodon">she is, I almost think, the prettiest creature I ever saw; about your age, and so gentle and nice.</q></p>
+<p><q toWhom="#laura #mme-perrodon" who="#mademoiselle-de-lafontaine">She is absolutely beautiful,</q> threw in Mademoiselle, who had peeped for a moment into the stranger’s room.</p>
+<p><q toWhom="#laura #mademoiselle-de-lafontaine" who="#mme-perrodon">And such a sweet voice!</q> added Madame Perrodon.</p>
+<p><q toWhom="#laura #mme-perrodon" who="#mademoiselle-de-lafontaine">Did you remark a woman in the carriage, after it was set up again, who did not get out,</q> inquired Mademoiselle, <q toWhom="#laura #mme-perrodon" who="#mademoiselle-de-lafontaine">but only looked from the window?</q></p>
 <p><q>No, we had not seen her.</q></p>
 <p>Then she described a hideous black woman, with a sort of colored turban on her head, and who was gazing all the time from the carriage window, nodding and grinning derisively towards the ladies, with gleaming eyes and large white eyeballs, and her teeth set as if in fury.</p>
 <p><q>Did you remark what an ill-looking pack of men the servants were?</q> asked Madame.</p>
