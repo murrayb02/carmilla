@@ -5,7 +5,7 @@
 <publicationStmt><p>Unpublished working edition.</p></publicationStmt>
 <sourceDesc><p>Project Gutenberg ebook 10007.</p></sourceDesc>
 </fileDesc>
-<xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><profileDesc>
+<xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><xenoData/><profileDesc>
 <particDesc>
 <listPerson>
 <person xml:id="laura"><persName>Laura</persName></person>
@@ -113,10 +113,10 @@
 <div type="chapter">
 <head>III. We Compare Notes</head>
 <p>We followed the <hi rend="italic">cortege</hi> with our eyes until it was swiftly lost to sight in the misty wood; and the very sound of the hoofs and the wheels died away in the silent night air.</p>
-<p>Nothing remained to assure us that the adventure had not been an illusion of a moment but the young lady, who just at that moment opened her eyes. I could not see, for her face was turned from me, but she raised her head, evidently looking about her, and I heard a very sweet voice ask complainingly, <q>Where is mamma?</q></p>
+<p>Nothing remained to assure us that the adventure had not been an illusion of a moment but the young lady, who just at that moment opened her eyes. I could not see, for her face was turned from me, but she raised her head, evidently looking about her, and I heard a very sweet voice ask complainingly, <q toWhom="#mme-perrodon" who="#carmilla">Where is mamma?</q></p>
 <p>Our good Madame Perrodon answered tenderly, and added some comfortable assurances.</p>
 <p>I then heard her ask:</p>
-<p><q>Where am I? What is this place?</q> and after that she said, <q>I don’t see the carriage; and Matska, where is she?</q></p>
+<p><q toWhom="#mme-perrodon" who="#carmilla">Where am I? What is this place?</q> and after that she said, <q>I don’t see the carriage; and Matska, where is she?</q></p>
 <p>Madame answered all her questions in so far as she understood them; and gradually the young lady remembered how the misadventure came about, and was glad to hear that no one in, or in attendance on, the carriage was hurt; and on learning that her mamma had left her here, till her return in about three months, she wept.</p>
 <p>I was going to add my consolations to those of Madame Perrodon when Mademoiselle De Lafontaine placed her hand upon my arm, saying:</p>
 <p><q>Don’t approach, one at a time is as much as she can at present converse with; a very little excitement would possibly overpower her now.</q></p>
