@@ -362,7 +362,7 @@
 <p>Mademoiselle laughed, but I fancied that Madame Perrodon looked anxious.</p>
 <p><q toWhom="#mme-perrodon #laura" who="#mademoiselle-de-lafontaine">By-the-by,</q> said Mademoiselle, laughing, <q>the long lime tree walk, behind Carmilla’s bedroom window, is haunted!</q></p>
 <p><q toWhom="#mademoiselle-de-lafontaine #laura" who="#mme-perrodon">Nonsense!</q> exclaimed Madame, who probably thought the theme rather inopportune, <q toWhom="#mademoiselle-de-lafontaine #laura" who="#mme-perrodon">and who tells that story, my dear?</q></p>
-<p><q>Martin says that he came up twice, when the old yard gate was being repaired, before sunrise, and twice saw the same female figure walking down the lime tree avenue.</q></p>
+<p><q toWhom="#mme-perrodon #laura " who="#mademoiselle-de-lafontaine">Martin says that he came up twice, when the old yard gate was being repaired, before sunrise, and twice saw the same female figure walking down the lime tree avenue.</q></p>
 <p><q>So he well might, as long as there are cows to milk in the river fields,</q> said Madame.</p>
 <p><q>I daresay; but Martin chooses to be frightened, and never did I see fool more frightened.</q></p>
 <p><q>You must not say a word about it to Carmilla, because she can see down that walk from her room window,</q> I interposed, <q>and she is, if possible, a greater coward than I.</q></p>
